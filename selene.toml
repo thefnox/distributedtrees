@@ -1,0 +1,2 @@
+std = "selene_definitions"
+exclude = ["src/net/client.luau", "src/net/server.luau", "src/net/types.luau"]

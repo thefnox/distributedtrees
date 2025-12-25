@@ -1,0 +1,11 @@
+option Casing = Snake
+option ServerOutput = "src/net/server.luau"
+option ClientOutput = "src/net/client.luau"
+option TypesOutput = "src/net/types.luau"
+
+event replicate_data {
+    from: Server,
+    type: Reliable,
+    call: SingleSync,
+    data: buffer,
+}

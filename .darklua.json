@@ -1,0 +1,25 @@
+{
+  "process": [
+    {
+      "rule": "convert_require",
+      "current": {
+        "name": "path",
+        "sources": {
+          "@pkg": "roblox_packages/",
+          "@net": "src/net/",
+          "@server": "src/server/",
+          "@services": "src/server/services/",
+          "@srv_systems": "src/server/services/systems/",
+          "@client": "src/client/",
+          "@controllers": "src/client/controllers/",
+          "@clt_systems": "src/client/controllers/systems/",
+          "@shared": "src/shared/"
+        }
+      },
+      "target": {
+        "name": "roblox",
+        "rojo_sourcemap": "sourcemap.json"
+      }
+    }
+  ]
+}

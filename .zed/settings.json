@@ -1,0 +1,62 @@
+{
+  "lsp": {
+    "luau-lsp": {
+      "settings": {
+        "luau-lsp": {
+          "completion": {
+            "imports": {
+              "enabled": true,
+              "separateGroupsWithLine": true,
+              "suggestServices": true,
+              "suggestRequires": false
+            }
+          },
+          "require": {
+            "mode": "relativeToFile",
+            "directoryAliases": {
+              "@lune/": ".lune/.lune-defs/",
+              "@pkg/": "roblox_packages/",
+              "@net/": "src/net/",
+              "@server/": "src/server/",
+              "@services/": "src/server/services/",
+              "@srv_systems/": "src/server/services/systems/",
+              "@client/": "src/client/",
+              "@controllers/": "src/client/controllers/",
+              "@clt_systems/": "src/client/controllers/systems/",
+              "@shared/": "src/shared/"
+            }
+          },
+          "inlayHints": {
+            "parameterNames": "all"
+          }
+        },
+        "ext": {
+          "roblox": {
+            "enabled": true,
+            "security_level": "roblox_script"
+          },
+          "fflags": {
+            "enable_by_default": false,
+            "sync": true
+          },
+          "binary": {
+            "ignore_system_version": false
+          }
+        }
+      }
+    }
+  },
+  "languages": {
+    "Luau": {
+      "formatter": {
+        "external": {
+          "command": "stylua",
+          "arguments": ["-"]
+        }
+      }
+    }
+  },
+  "file_types": {
+    "Luau": ["lua"]
+  }
+}

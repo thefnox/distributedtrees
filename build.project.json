@@ -1,0 +1,27 @@
+{
+  "name": "roblox-project-template",
+  "emitLegacyScripts": false,
+  "tree": {
+    "$className": "DataModel",
+
+    "ServerScriptService": {
+      "$path": "dist/server"
+    },
+
+    "ReplicatedStorage": {
+      "$path": "dist/shared",
+
+      "net": {
+        "$path": "dist/net"
+      },
+
+      "client": {
+        "$path": "dist/client"
+      },
+
+      "packages": {
+        "$path": "roblox_packages"
+      }
+    }
+  }
+}
